@@ -13,7 +13,7 @@ This project predicts stock price movement using historical data and sentiment a
 ## 🚀 Installation
 Run the following command to install dependencies:
 ```bash
-pip isntall -r requirements.txt
+pip install -r requirements.txt
 ```
 
 ## 🏁 Usage
